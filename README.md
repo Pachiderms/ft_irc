@@ -33,8 +33,7 @@ Stop the server:
 ctrl-C
 ```
 ### Connecting a Client
-You can use any standard IRC client (like Irssi, mIRC, or HexChat) to connect:
-### Using Irssi
+### Using Irssi (IRC CLient)
 ```bash
 irssi
 /connect localhost 6667 <password>
